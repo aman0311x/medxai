@@ -31,7 +31,11 @@ deployment = ["onnx>=1.14", "onnxruntime>=1.16"]
 Homepage = "https://github.com/aman0311x/medxai"
 
 [tool.black]
-target-version = ['py313']
+target-version = ['py39']
 
 [tool.isort]
 profile = "black"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["venv", ".venv", "build", "dist", "*.egg-info"]
